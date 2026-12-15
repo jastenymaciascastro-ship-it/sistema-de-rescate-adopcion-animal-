@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Rescate y Adopciones Animales.">
+  <title>Reportar un caso | Rescate Animal</title>
+  <link rel="stylesheet" href="ui-kit/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rescate Animal, inicio">
+      <span class="brand__mark" aria-hidden="true">RA</span>
+      <span>Rescate<span class="brand__accent">Animal</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="index.html" >Dashboard</a>
+      <a href="reportar.html" aria-current="page">Reportar</a>
+      <a href="rescates.html" >Rescates</a>
+    </nav>
+    <a class="button button--primary button--small header-cta" href="reportar.html">Registrar caso</a>
+  </header>
+  <main class="container page-main">
+
+    <section class="section page-intro">
+      <span class="eyebrow">FORMULARIO DE REGISTRO</span>
+      <h1>Reportar un animal</h1>
+      <p class="muted">Registra la información básica del animal y describe la situación para facilitar su atención.</p>
+    </section>
+    <section class="section section--split report-layout">
+      <div class="report-info">
+        <div class="alert alert--info"><strong>Antes de reportar:</strong> proporciona información clara y verificable. Si existe peligro inmediato, contacta a los servicios locales correspondientes.</div>
+        <h2>¿Qué información necesitamos?</h2>
+        <ul class="check-list">
+          <li>Ubicación aproximada donde se encuentra el animal.</li>
+          <li>Especie y características visibles.</li>
+          <li>Descripción de su estado y necesidades.</li>
+          <li>Una referencia de contacto, si corresponde.</li>
+        </ul>
+        <div class="notice-card"><span>🐾</span><div><strong>Tu reporte puede marcar la diferencia.</strong><p>La información será utilizada como registro demostrativo dentro de esta actividad académica.</p></div></div>
+      </div>
+      <form class="form-card" action="#" method="get">
+        <h2>Datos del reporte</h2>
+        <div class="form-field"><label for="animal-name">Nombre o identificación</label><input id="animal-name" name="animal-name" type="text" placeholder="Ej. Max o animal sin identificar" required></div>
+        <div class="form-row">
+          <div class="form-field"><label for="species">Especie</label><select id="species" name="species" required><option value="">Seleccionar</option><option>Perro</option><option>Gato</option><option>Otro</option></select></div>
+          <div class="form-field"><label for="priority">Prioridad</label><select id="priority" name="priority" required><option value="">Seleccionar</option><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+        </div>
+        <div class="form-field"><label for="location">Ubicación</label><input id="location" name="location" type="text" placeholder="Sector, ciudad o referencia" required></div>
+        <div class="form-field"><label for="description">Descripción del caso</label><textarea id="description" name="description" rows="5" placeholder="Describe el estado del animal y lo sucedido..." required></textarea><small>Evita incluir datos personales sensibles en la descripción.</small></div>
+        <div class="form-field"><label for="contact">Contacto (opcional)</label><input id="contact" name="contact" type="text" placeholder="Correo o teléfono de referencia"></div>
+        <div class="button-row"><button class="button button--primary" type="submit">Enviar reporte</button><button class="button button--secondary" type="reset">Limpiar formulario</button></div>
+      </form>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <span>Rescate Animal · Sistema de gestión y adopciones</span>
+    <span>Interfaz adaptable · HTML5 y CSS3</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Rescate y Adopciones Animales.">
+  <title>Dashboard | Rescate Animal</title>
+  <link rel="stylesheet" href="ui-kit/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rescate Animal, inicio">
+      <span class="brand__mark" aria-hidden="true">RA</span>
+      <span>Rescate<span class="brand__accent">Animal</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Dashboard</a>
+      <a href="reportar.html" >Reportar</a>
+      <a href="rescates.html" >Rescates</a>
+    </nav>
+    <a class="button button--primary button--small header-cta" href="reportar.html">Registrar caso</a>
+  </header>
+  <main class="container page-main">
+
+    <section class="hero page-hero">
+      <div class="hero__content">
+        <span class="eyebrow">PANEL GENERAL · RESCATE ANIMAL</span>
+        <h1>Una segunda oportunidad comienza aquí.</h1>
+        <p>Administra reportes, conoce los casos activos y da seguimiento a los animales que necesitan ayuda.</p>
+        <div class="button-row">
+          <a class="button button--primary" href="reportar.html">Reportar un animal</a>
+          <a class="button button--outline" href="rescates.html">Ver rescates</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="pet-illustration"><span>🐾</span><strong>Rescatar<br>transforma vidas</strong><small>Ayuda · Protege · Adopta</small></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">RESUMEN</span><h2>Indicadores del sistema</h2></div>
+        <p>Vista general de los registros demostrativos del proyecto.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="card stat-card"><span class="stat-icon">🐾</span><p class="stat-label">Animales registrados</p><strong class="stat-number">24</strong><span class="stat-note">Registros de ejemplo</span></article>
+        <article class="card stat-card"><span class="stat-icon">🩺</span><p class="stat-label">En atención</p><strong class="stat-number">08</strong><span class="stat-note">Casos en seguimiento</span></article>
+        <article class="card stat-card"><span class="stat-icon">🏡</span><p class="stat-label">En adopción</p><strong class="stat-number">11</strong><span class="stat-note">Disponibles para un hogar</span></article>
+        <article class="card stat-card"><span class="stat-icon">🚨</span><p class="stat-label">Prioridad alta</p><strong class="stat-number">05</strong><span class="stat-note">Requieren atención</span></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">ACTIVIDAD RECIENTE</span><h2>Casos destacados</h2></div>
+        <a class="text-link" href="rescates.html">Ver todos los casos →</a>
+      </div>
+      <div class="component-grid">
+        <article class="card animal-card"><div class="animal-card__media"><span class="animal-card__emoji">🐶</span><span class="badge badge--success">En adopción</span></div><div class="card__body"><div class="card__meta"><span>PERRO · 2 AÑOS</span><span class="status-dot">Disponible</span></div><h3>Max</h3><p>Amigable y activo. Busca una familia que le brinde un hogar seguro.</p><div class="card__footer"><span class="location">📍 Manta</span><a class="text-link" href="rescates.html">Detalles →</a></div></div></article>
+        <article class="card animal-card"><div class="animal-card__media animal-card__media--peach"><span class="animal-card__emoji">🐱</span><span class="badge badge--warning">En evaluación</span></div><div class="card__body"><div class="card__meta"><span>GATO · 8 MESES</span><span class="status-dot status-dot--warning">Seguimiento</span></div><h3>Luna</h3><p>Tranquila y cariñosa. Se encuentra en valoración veterinaria preventiva.</p><div class="card__footer"><span class="location">📍 Portoviejo</span><a class="text-link" href="rescates.html">Detalles →</a></div></div></article>
+        <article class="card animal-card"><div class="animal-card__media animal-card__media--blue"><span class="animal-card__emoji">🐕</span><span class="badge badge--danger">Caso urgente</span></div><div class="card__body"><div class="card__meta"><span>PERRO · 4 AÑOS</span><span class="status-dot status-dot--danger">Prioridad alta</span></div><h3>Rocky</h3><p>Necesita atención y un espacio temporal durante su recuperación.</p><div class="card__footer"><span class="location">📍 Montecristi</span><a class="text-link" href="rescates.html">Detalles →</a></div></div></article>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <span>Rescate Animal · Sistema de gestión y adopciones</span>
+    <span>Interfaz adaptable · HTML5 y CSS3</span>
+  </footer>
+</body>
+</html>

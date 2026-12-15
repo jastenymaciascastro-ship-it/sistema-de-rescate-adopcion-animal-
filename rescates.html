@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de Rescate y Adopciones Animales.">
+  <title>Rescates | Rescate Animal</title>
+  <link rel="stylesheet" href="ui-kit/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rescate Animal, inicio">
+      <span class="brand__mark" aria-hidden="true">RA</span>
+      <span>Rescate<span class="brand__accent">Animal</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="index.html" >Dashboard</a>
+      <a href="reportar.html" >Reportar</a>
+      <a href="rescates.html" aria-current="page">Rescates</a>
+    </nav>
+    <a class="button button--primary button--small header-cta" href="reportar.html">Registrar caso</a>
+  </header>
+  <main class="container page-main">
+
+    <section class="section page-intro">
+      <span class="eyebrow">REGISTRO Y SEGUIMIENTO</span>
+      <h1>Animales rescatados</h1>
+      <p class="muted">Consulta los casos de ejemplo, su estado actual y las acciones de seguimiento.</p>
+    </section>
+    <section class="section">
+      <div class="section-heading"><div><span class="eyebrow">CASOS REGISTRADOS</span><h2>Seguimiento de rescates</h2></div><a class="button button--primary button--small" href="reportar.html">+ Nuevo reporte</a></div>
+      <div class="filters-panel">
+        <div class="form-field"><label for="filter-species">Especie</label><select id="filter-species"><option>Todas</option><option>Perro</option><option>Gato</option></select></div>
+        <div class="form-field"><label for="filter-status">Estado</label><select id="filter-status"><option>Todos</option><option>En adopción</option><option>En evaluación</option><option>Atención urgente</option></select></div>
+        <p class="filter-note">Filtros ilustrativos para la presentación de la interfaz.</p>
+      </div>
+      <div class="rescue-grid">
+        <article class="card animal-card"><div class="animal-card__media"><span class="animal-card__emoji">🐶</span><span class="badge badge--success">En adopción</span></div><div class="card__body"><div class="card__meta"><span>RA-001 · PERRO</span><span class="status-dot">Estable</span></div><h3>Max</h3><p>Rescatado en Manta. Se encuentra estable y listo para iniciar proceso de adopción.</p><div class="case-details"><span><b>Edad:</b> 2 años</span><span><b>Ubicación:</b> Manta</span></div><div class="card__footer"><span class="location">Seguimiento activo</span><span class="badge-text success-text">Disponible</span></div></div></article>
+        <article class="card animal-card"><div class="animal-card__media animal-card__media--peach"><span class="animal-card__emoji">🐱</span><span class="badge badge--warning">En evaluación</span></div><div class="card__body"><div class="card__meta"><span>RA-002 · GATO</span><span class="status-dot status-dot--warning">Revisión</span></div><h3>Luna</h3><p>Rescatada en Portoviejo. Está en valoración preventiva y observación.</p><div class="case-details"><span><b>Edad:</b> 8 meses</span><span><b>Ubicación:</b> Portoviejo</span></div><div class="card__footer"><span class="location">Seguimiento activo</span><span class="badge-text warning-text">En proceso</span></div></div></article>
+        <article class="card animal-card"><div class="animal-card__media animal-card__media--blue"><span class="animal-card__emoji">🐕</span><span class="badge badge--danger">Urgente</span></div><div class="card__body"><div class="card__meta"><span>RA-003 · PERRO</span><span class="status-dot status-dot--danger">Prioridad alta</span></div><h3>Rocky</h3><p>Rescatado en Montecristi. Requiere atención y un hogar temporal.</p><div class="case-details"><span><b>Edad:</b> 4 años</span><span><b>Ubicación:</b> Montecristi</span></div><div class="card__footer"><span class="location">Atención requerida</span><span class="badge-text danger-text">Prioritario</span></div></div></article>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <span>Rescate Animal · Sistema de gestión y adopciones</span>
+    <span>Interfaz adaptable · HTML5 y CSS3</span>
+  </footer>
+</body>
+</html>
