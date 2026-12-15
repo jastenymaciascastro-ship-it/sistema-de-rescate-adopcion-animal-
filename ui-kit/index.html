@@ -1,3 +1,127 @@
-# sistema-de-rescate-adopcion-animal-
-## Diagramas UML
-El proyecto incluye el diagrama de casos de uso y el diagrama de clases del Sistema de Control de Rescate y Adopción Animal. Estos modelos representan las funciones principales, los actores involucrados y las relaciones entre las clases del sistema.
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca reutilizable de componentes UI para el Sistema de Rescate y Adopciones Animales.">
+  <title>UI Kit | Rescate Animal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Rescate Animal, inicio">
+      <span class="brand__mark" aria-hidden="true">RA</span>
+      <span>Rescate<span class="brand__accent">Animal</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#componentes">Componentes</a>
+      <a href="#formulario">Formulario</a>
+      <a href="#estados">Estados</a>
+    </nav>
+    <a class="button button--primary button--small" href="#formulario">Registrar caso</a>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero__content">
+        <span class="eyebrow">DESIGN SYSTEM · VERSIÓN 1.0</span>
+        <h1>Una segunda oportunidad comienza aquí.</h1>
+        <p>Componentes visuales reutilizables para facilitar el registro, seguimiento y adopción responsable de animales rescatados.</p>
+        <div class="button-row">
+          <a class="button button--primary" href="#componentes">Explorar componentes</a>
+          <a class="button button--outline" href="#formulario">Ver formulario</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="pet-illustration"><span>🐾</span><strong>Adopta<br>con amor</strong><small>Rescatar transforma vidas</small></div>
+      </div>
+    </section>
+    <section class="section" id="componentes">
+      <div class="section-heading">
+        <div><span class="eyebrow">BIBLIOTECA UI</span><h2>Componentes principales</h2></div>
+        <p>Elementos consistentes, accesibles y fáciles de reutilizar.</p>
+      </div>
+      <div class="component-grid">
+        <article class="card animal-card">
+          <div class="animal-card__media"><span class="animal-card__emoji" aria-hidden="true">🐶</span><span class="badge badge--success">En adopción</span></div>
+          <div class="card__body">
+            <div class="card__meta"><span>PERRO · 2 AÑOS</span><span class="status-dot">Disponible</span></div>
+            <h3>Max</h3>
+            <p>Amigable, activo y sociable. Busca una familia que le brinde un hogar seguro.</p>
+            <div class="card__footer"><span class="location">📍 Manta, Ecuador</span><a class="text-link" href="#formulario">Conocer más →</a></div>
+          </div>
+        </article>
+        <article class="card animal-card">
+          <div class="animal-card__media animal-card__media--peach"><span class="animal-card__emoji" aria-hidden="true">🐱</span><span class="badge badge--warning">En evaluación</span></div>
+          <div class="card__body">
+            <div class="card__meta"><span>GATO · 8 MESES</span><span class="status-dot status-dot--warning">Seguimiento</span></div>
+            <h3>Luna</h3>
+            <p>Tranquila y cariñosa. Se encuentra en valoración veterinaria preventiva.</p>
+            <div class="card__footer"><span class="location">📍 Portoviejo, Ecuador</span><a class="text-link" href="#formulario">Conocer más →</a></div>
+          </div>
+        </article>
+        <article class="card animal-card">
+          <div class="animal-card__media animal-card__media--blue"><span class="animal-card__emoji" aria-hidden="true">🐕</span><span class="badge badge--danger">Caso urgente</span></div>
+          <div class="card__body">
+            <div class="card__meta"><span>PERRO · 4 AÑOS</span><span class="status-dot status-dot--danger">Prioridad alta</span></div>
+            <h3>Rocky</h3>
+            <p>Requiere atención y un espacio temporal mientras completa su recuperación.</p>
+            <div class="card__footer"><span class="location">📍 Montecristi, Ecuador</span><a class="text-link" href="#formulario">Conocer más →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section section--split" id="formulario">
+      <div>
+        <span class="eyebrow">COMPONENTES DE FORMULARIO</span>
+        <h2>Registrar un animal rescatado</h2>
+        <p class="muted">Los campos incluyen etiquetas visibles, ayudas de formato y estados de foco para facilitar su utilización.</p>
+        <div class="alert alert--info"><strong>Importante:</strong> registra información verificable y evita publicar datos personales sensibles.</div>
+      </div>
+      <form class="form-card" action="#" method="get">
+        <div class="form-field">
+          <label for="animal-name">Nombre del animal</label>
+          <input id="animal-name" name="animal-name" type="text" placeholder="Ej. Max" required>
+          <small>Utiliza el nombre de identificación o uno provisional.</small>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="species">Especie</label>
+            <select id="species" name="species" required>
+              <option value="">Seleccionar</option><option>Perro</option><option>Gato</option><option>Otro</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="priority">Prioridad</label>
+            <select id="priority" name="priority" required>
+              <option value="">Seleccionar</option><option>Alta</option><option>Media</option><option>Baja</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="description">Descripción del caso</label>
+          <textarea id="description" name="description" rows="3" placeholder="Describe brevemente la situación..."></textarea>
+        </div>
+        <div class="button-row">
+          <button class="button button--primary" type="submit">Guardar registro</button>
+          <button class="button button--secondary" type="reset">Limpiar</button>
+        </div>
+      </form>
+    </section>
+    <section class="section" id="estados">
+      <div class="section-heading"><div><span class="eyebrow">RETROALIMENTACIÓN</span><h2>Alertas y estados</h2></div><p>Mensajes diferenciados por intención y nivel de urgencia.</p></div>
+      <div class="alert-stack">
+        <div class="alert alert--success"><span class="alert__icon">✓</span><div><strong>Registro guardado</strong><p>La información del animal se ha registrado correctamente.</p></div></div>
+        <div class="alert alert--warning"><span class="alert__icon">!</span><div><strong>Información pendiente</strong><p>Revisa los campos obligatorios antes de continuar.</p></div></div>
+        <div class="alert alert--danger"><span class="alert__icon">×</span><div><strong>Atención prioritaria</strong><p>El caso requiere valoración y seguimiento inmediato.</p></div></div>
+      </div>
+      <div class="button-row button-row--states">
+        <button class="button button--primary" type="button">Primario</button>
+        <button class="button button--secondary" type="button">Secundario</button>
+        <button class="button button--danger" type="button">Peligro</button>
+        <button class="button button--outline" type="button">Contorno</button>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>Rescate Animal · Sistema de gestión y adopciones</span><span>Biblioteca UI · CSS3 puro · 2026</span></footer>
+</body>
+</html>
