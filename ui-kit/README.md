@@ -20,3 +20,24 @@ Abre index.html en un navegador actualizado. Comprueba los enlaces, estados de b
 
 ## Publicación y evidencias
 La rama de trabajo es feature/ui-kit. Realiza commits descriptivos, publica los archivos y solicita la fusión hacia develop. Para evidenciar el proceso, captura la rama activa, git status, commit, publicación y Pull Request fusionado.
+
+## Guia de uso de la biblioteca UI
+
+### Archivos principales
+- index.html: pagina de demostracion de los componentes.
+- style.css: estilos reutilizables desarrollados con CSS3 puro.
+- README.md: documentacion del proyecto.
+
+### Componentes disponibles
+- Botones: primario, secundario, peligro y contorno.
+- Tarjetas: presentacion de animales rescatados.
+- Badges: identificacion de estados.
+- Formularios: registro de animales.
+- Alertas: mensajes de exito, advertencia e informacion.
+
+### Adaptabilidad
+La interfaz incorpora media queries para adaptar la presentacion a diferentes tamanos de pantalla y contempla la preferencia de movimiento reducido.
+
+### Visualizacion
+Para visualizar la biblioteca, abre el archivo index.html en un navegador. Mant�n index.html y style.css dentro de la misma carpeta ui-kit.
+
